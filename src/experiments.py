@@ -13,7 +13,7 @@ from metrics import paired_tests, run_one, summarise, to_df
 from plots import plot_convergence, plot_gap_boxplots, plot_runtime, plot_sweeps
 
 SOLVER_SOURCES = {
-    "GA": ("ga_all_in_one", "solve"),
+    "GA": ("genetic_algorithm", "solve"),
     "MA": ("memetic_algorithm", "solve"),
 }
 

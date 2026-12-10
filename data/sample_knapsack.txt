@@ -1,0 +1,7 @@
+﻿# Format: capacity on line 1, then each item as: value weight
+50
+60 10
+100 20
+120 30
+80 15
+40 5
