@@ -3,8 +3,8 @@ import time
 import tkinter as tk
 
 from gui import KnapsackGUI, GA_NAME, MA_NAME
-from ga_all_in_one import solve_ga
-from memetic_algorithm import solve_ma
+from ga import solve_ga
+from ma import solve_ma
 
 
 SOLVERS = {
